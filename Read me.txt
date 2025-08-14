@@ -1,0 +1,39 @@
+# Attendance Management System
+# Overview
+This is a **Python-based Attendance Management System** that uses **face recognition** to mark attendance. Users’ faces are recognized through the webcam, and attendance is automatically saved to a CSV file. The project uses **Flask** for the web interface and **OpenCV + face_recognition** for face detection and recognition.
+#Features
+- Real-time face recognition using the webcam  
+- Automatic attendance logging in `attendance.csv`  
+- Simple web interface using Flask  
+- Easy to add new faces in the "known_faces" folder  
+- CSV file stores name, date, and time of attendance  
+---
+# Technologies Used
+- Python 3.10  
+- Flask  
+- OpenCV  
+- face_recognition  
+- dlib  
+- CSV  
+---
+# Installation
+1. **Clone the repository**
+git clone <your-repo-link>
+cd <repo-folder>
+2.Create a virtual environment
+python -m venv attend_env
+attend_env\Scripts\activate   # Windows
+3.Install required packages
+pip install dlib-19.24.1-cp310-cp310-win_amd64.whl  # download wheel from Gohlke
+pip install face_recognition flask opencv-python
+4.Usage
+Put images of known faces in the folder known_faces/
+Run the web app
+python app.py
+Open your browser at http://127.0.0.1:5000
+Click on Recognize Faces → webcam will open and attendance will be logged
+5.CSV Output
+attendance.csv will store:
+Name
+Date
+Time
